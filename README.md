@@ -13,6 +13,14 @@ Add production-shaped calls, meetings, AI agents, and operator dashboards to a w
 | Calls Dashboard | `mediasfu-calls` | Calls, history, and telephony operations |
 | Agents Dashboard | `mediasfu-agent-dashboard` | Agent monitoring and operator takeover |
 
+## Add more when you need it
+
+- **[Sign language](https://mediasfu.com/sign-language).** A 3D avatar signs what people say, in American or British Sign Language. Signing in ASL becomes captions and a voice (beta).
+- **[Live translation](https://mediasfu.com/live-translation-api).** Everyone speaks their own language and hears the others in theirs, with live captions, in 50+ languages.
+- **[AI agents by web and phone](https://mediasfu.com/ai-agents).** They hold a real conversation. You read along live, and a person can take over mid-call.
+
+**Already meeting in Zoom, Teams or Google Meet?** [Meeting Assist](https://mediasfu.com/meeting-assist) adds live translation, captions and AI notes to the call you are in, with the Chrome extension or the MediaSFU app on Windows, Mac, Linux, iPhone and Android. Nobody else in the call installs anything. It's a separate MediaSFU product.
+
 ## Installation
 
 ### CDN
